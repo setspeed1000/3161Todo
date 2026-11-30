@@ -485,9 +485,10 @@
     {
       "date": "2026-11-30",
       "note": "",
-      "agenda": "November 26th Meeting Agenda\n• 2:45 - 4:00\n• Leads meeting 4:00 - 4:30\n• Electrical: Crimping Workshop \n• Media: Promotional posts for Gingerbread competition\n• Everyone, check if your parents have been receiving emails from the team\n• Uniform orders overdue, get them in asap (https://docs.google.com/forms/d/e/1FAIpQLSejkcIbSScE4iVsUD_n4h7duxgJK50CGIciSLNcqSm8LJuIgQ/viewform?usp=header)\n• Make buttons\n• Safety Captain training (tbd)\n\nLeads, documentation is incredibly important. You must document what your sub teams do today https://docs.google.com/document/d/1DAoQdpHQuYg-Vi00LWIiT04Kszqdo8y0ApO3d_P4IVg/edit?tab=t.0",
+      "agenda": "November 26th Meeting Agenda\n• 2:45 - 4:00\n• Leads meeting 4:00 - 4:30\n• Electrical: Crimping Workshop \n• Media: Promotional posts for Gingerbread competition\n• Everyone, check if your parents have been receiving emails from the team\n• Uniform orders overdue, get them in asap (https://docs.google.com/forms/d/e/1FAIpQLSejkcIbSScE4iVsUD_n4h7duxgJK50CGIciSLNcqSm8LJuIgQ/viewform?usp=header)\n• Business: work on the workshop and sponsorship emails\n• Make buttons\n• Safety Captain training (tbd)\n\nLeads, documentation is incredibly important. You must document what your sub teams do today https://docs.google.com/document/d/1DAoQdpHQuYg-Vi00LWIiT04Kszqdo8y0ApO3d_P4IVg/edit?tab=t.0",
       "active": [
         "electrical",
+        "business",
         "outreach",
         "media"
       ]
@@ -837,5 +838,5 @@
       "deleted": "2026-11-09"
     }
   ],
-  "updated": "2026-11-30T13:16:47.483Z"
+  "updated": "2026-11-30T13:18:29.507Z"
 }
