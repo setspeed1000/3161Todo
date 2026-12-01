@@ -621,6 +621,11 @@
       "id": "8cad5e74-10e6-4464-b9ca-5a0eeee51a9f",
       "date": "2026-11-26",
       "title": "Team Fee Due"
+    },
+    {
+      "id": "db88d532-6ca9-4d78-a9a2-51c4bb6cd3e3",
+      "date": "2026-12-07",
+      "title": "STEMly OA Post needs to be finished + posted"
     }
   ],
   "workshops": [
@@ -765,6 +770,13 @@
       "start": "2026-11-30",
       "end": "",
       "location": "Shop"
+    },
+    {
+      "id": "9b0234ea-31a9-4e84-9a8f-6567cb60619c",
+      "name": "Gingerbotics",
+      "start": "2026-12-15",
+      "end": "",
+      "location": "Holy Trinity"
     }
   ],
   "checklists": [
@@ -916,5 +928,5 @@
       "deleted": "2026-11-09"
     }
   ],
-  "updated": "2026-12-01T02:36:58.018Z"
+  "updated": "2026-12-01T02:41:20.482Z"
 }
