@@ -375,6 +375,84 @@
       "status": "todo",
       "notes": "",
       "parts": []
+    },
+    {
+      "id": "862746a1-da11-4aef-85f5-67b8100128c9",
+      "team": "media",
+      "title": "Post Promotional Post #1",
+      "owner": "",
+      "subsystem": "Other",
+      "priority": "High",
+      "due": "2026-12-01",
+      "done": false,
+      "status": "todo",
+      "notes": "",
+      "parts": []
+    },
+    {
+      "id": "6efe8f93-16eb-49be-a8e9-5f3cf1fdc22a",
+      "team": "media",
+      "title": "Weekly member highlight #1 - Sara and daniel",
+      "owner": "",
+      "subsystem": "Other",
+      "priority": "High",
+      "due": "2026-12-03",
+      "done": false,
+      "status": "todo",
+      "notes": "",
+      "parts": []
+    },
+    {
+      "id": "b2e66b43-766b-4e6e-a05d-0c570a822d16",
+      "team": "media",
+      "title": "Film + Post Promotional Post #2",
+      "owner": "",
+      "subsystem": "Other",
+      "priority": "High",
+      "due": "2026-12-03",
+      "done": false,
+      "status": "todo",
+      "notes": "",
+      "parts": []
+    },
+    {
+      "id": "8ca010b2-48ef-4427-a70c-270b36e73968",
+      "team": "media",
+      "title": "Post reminder to sign up 4 gingerbotics",
+      "owner": "",
+      "subsystem": "Other",
+      "priority": "High",
+      "due": "2026-12-07",
+      "done": false,
+      "status": "todo",
+      "notes": "",
+      "parts": []
+    },
+    {
+      "id": "0079077e-c50f-49bd-b339-1f198fd67a5e",
+      "team": "media",
+      "title": "Film + Post promotional Post #3",
+      "owner": "",
+      "subsystem": "Other",
+      "priority": "High",
+      "due": "2026-12-10",
+      "done": false,
+      "status": "todo",
+      "notes": "",
+      "parts": []
+    },
+    {
+      "id": "d10428b2-7ddd-4397-b109-297a0454b8e1",
+      "team": "media",
+      "title": "Weekly member highlight #2",
+      "owner": "",
+      "subsystem": "Other",
+      "priority": "High",
+      "due": "2026-12-10",
+      "done": false,
+      "status": "todo",
+      "notes": "",
+      "parts": []
     }
   ],
   "meetings": [
@@ -838,5 +916,5 @@
       "deleted": "2026-11-09"
     }
   ],
-  "updated": "2026-11-30T13:18:29.507Z"
+  "updated": "2026-12-01T02:36:58.018Z"
 }
