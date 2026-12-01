@@ -700,6 +700,15 @@
       "time": "",
       "where": "Shop",
       "notes": ""
+    },
+    {
+      "id": "3f6f290f-d58c-423e-89df-32c1df6b26eb",
+      "team": "business",
+      "date": "2026-12-03",
+      "title": "Into to Business Workshop",
+      "time": "",
+      "where": "Class above shop",
+      "notes": ""
     }
   ],
   "events": [
@@ -928,5 +937,5 @@
       "deleted": "2026-11-09"
     }
   ],
-  "updated": "2026-12-01T02:41:20.482Z"
+  "updated": "2026-12-01T02:42:13.197Z"
 }
