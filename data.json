@@ -587,8 +587,12 @@
     {
       "date": "2026-12-03",
       "note": "",
-      "agenda": "",
-      "active": []
+      "agenda": "December 3rd Meeting Agenda\n• 2:45 - 4:30\n• Outreach: Sara and Daniel, come see me asap\n• Media: film promotional reels, work on member highlight, STEMly OA post should be released by Monday\n• Anyone interested in media can help out with reels\n•  Business workshop - \n• Uniform orders overdue; get them in asap (https://docs.google.com/forms/d/e/1FAIpQLSejkcIbSScE4iVsUD_n4h7duxgJK50CGIciSLNcqSm8LJuIgQ/viewform?usp=header)\n• Make buttons\n• Safety needs to be done!!! You may not participate in shop activities until this is done; refer to current members for the list of people.\n• Safety Captain training - Adriana and Genesis, see Audrey for help\n• Gingerbotics approaching; please sign up if you are available\n• \nLeads, documentation is incredibly important. You must document what your sub teams do today https://docs.google.com/document/d/1DAoQdpHQuYg-Vi00LWIiT04Kszqdo8y0ApO3d_P4IVg/edit?tab=t.0",
+      "active": [
+        "business",
+        "outreach",
+        "media"
+      ]
     },
     {
       "date": "2026-12-07",
@@ -950,5 +954,5 @@
       "deleted": "2026-11-09"
     }
   ],
-  "updated": "2026-12-01T03:09:46.027Z"
+  "updated": "2026-12-03T13:30:29.714Z"
 }
