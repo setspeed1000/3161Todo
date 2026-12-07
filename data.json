@@ -469,6 +469,22 @@
       "status": "todo",
       "notes": "",
       "parts": []
+    },
+    {
+      "id": "f2bc8e9c-e239-4f03-87b3-537e0b86da43",
+      "team": "programming",
+      "title": "2025 Code rebuild with app",
+      "owner": "Mathias",
+      "subsystem": "Other",
+      "priority": "Low",
+      "due": "",
+      "done": false,
+      "status": "doing",
+      "notes": "Simulate 2025 code with programming app",
+      "parts": [],
+      "plan": [
+        "2026-12-07"
+      ]
     }
   ],
   "meetings": [
@@ -745,6 +761,15 @@
       "time": "2:45 - 4:30PM",
       "where": "Room Upstairs",
       "notes": "Bring a Laptop and Mouse"
+    },
+    {
+      "id": "d192a22e-090e-461d-8bf9-a65f414a8c0d",
+      "team": "programming",
+      "date": "2026-12-10",
+      "title": "Feeder Code workshop",
+      "time": "2:45 to 3:30",
+      "where": "Classroom",
+      "notes": ""
     }
   ],
   "events": [
@@ -980,5 +1005,5 @@
       "deleted": "2026-11-09"
     }
   ],
-  "updated": "2026-12-07T14:09:47.188Z"
+  "updated": "2026-12-07T21:01:13.305Z"
 }
