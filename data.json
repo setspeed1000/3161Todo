@@ -736,6 +736,15 @@
       "time": "",
       "where": "Class above shop",
       "notes": ""
+    },
+    {
+      "id": "0021c079-193d-4abc-a06f-f4b78e7e1bac",
+      "team": "design",
+      "date": "2026-12-07",
+      "title": "FRCDesign.org",
+      "time": "2:45 - 4:30PM",
+      "where": "Room Upstairs",
+      "notes": "Bring a Laptop and Mouse"
     }
   ],
   "events": [
@@ -971,5 +980,5 @@
       "deleted": "2026-11-09"
     }
   ],
-  "updated": "2026-12-07T14:07:13.197Z"
+  "updated": "2026-12-07T14:09:47.188Z"
 }
