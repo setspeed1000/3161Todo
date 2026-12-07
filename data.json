@@ -384,10 +384,11 @@
       "subsystem": "Social media",
       "priority": "High",
       "due": "2026-12-01",
-      "done": false,
-      "status": "todo",
+      "done": true,
+      "status": "done",
       "notes": "",
-      "parts": []
+      "parts": [],
+      "doneOn": "2026-12-04"
     },
     {
       "id": "6efe8f93-16eb-49be-a8e9-5f3cf1fdc22a",
@@ -397,10 +398,11 @@
       "subsystem": "Social media",
       "priority": "High",
       "due": "2026-12-03",
-      "done": false,
-      "status": "todo",
+      "done": true,
+      "status": "done",
       "notes": "",
-      "parts": []
+      "parts": [],
+      "doneOn": "2026-12-04"
     },
     {
       "id": "b2e66b43-766b-4e6e-a05d-0c570a822d16",
@@ -410,10 +412,11 @@
       "subsystem": "Social media",
       "priority": "High",
       "due": "2026-12-03",
-      "done": false,
-      "status": "todo",
+      "done": true,
+      "status": "done",
       "notes": "",
-      "parts": []
+      "parts": [],
+      "doneOn": "2026-12-04"
     },
     {
       "id": "8ca010b2-48ef-4427-a70c-270b36e73968",
@@ -594,6 +597,12 @@
         "outreach",
         "media"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "note": "",
+      "agenda": "- FLL Setup\n- Pizza provided for volunteers",
+      "active": []
     },
     {
       "date": "2026-12-07",
@@ -804,6 +813,13 @@
       "start": "2026-12-15",
       "end": "",
       "location": "Holy Trinity"
+    },
+    {
+      "id": "11ad79a2-5f59-46c9-b7e3-f4789c56506b",
+      "name": "FLL",
+      "start": "2026-12-05",
+      "end": "",
+      "location": "Holy Trinity"
     }
   ],
   "checklists": [
@@ -955,5 +971,5 @@
       "deleted": "2026-11-09"
     }
   ],
-  "updated": "2026-12-03T15:20:33.412Z"
+  "updated": "2026-12-07T14:07:13.197Z"
 }
