@@ -339,7 +339,7 @@
       "owner": "Mathias",
       "subsystem": "Other",
       "priority": "High",
-      "due": "2026-11-12",
+      "due": "",
       "done": false,
       "status": "doing",
       "notes": "Create a separate branch and begin organizing and compartmentalizing code",
@@ -481,10 +481,7 @@
       "done": false,
       "status": "doing",
       "notes": "Simulate 2025 code with programming app",
-      "parts": [],
-      "plan": [
-        "2026-12-07"
-      ]
+      "parts": []
     }
   ],
   "meetings": [
@@ -1005,5 +1002,5 @@
       "deleted": "2026-11-09"
     }
   ],
-  "updated": "2026-12-07T21:01:13.305Z"
+  "updated": "2026-12-07T21:01:47.715Z"
 }
