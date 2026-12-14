@@ -288,19 +288,6 @@
       "filled": 0
     },
     {
-      "id": "eb956306-59af-41be-b061-031100c9d8fd",
-      "team": "media",
-      "title": "Pre-Stemley OA Post",
-      "owner": "Paget + Daniel",
-      "subsystem": "Branding",
-      "priority": "High",
-      "due": "2026-10-30",
-      "done": false,
-      "status": "todo",
-      "notes": "",
-      "parts": []
-    },
-    {
       "id": "ae1662db-98d4-48e5-bb1f-4ae7ec70a647",
       "team": "programming",
       "title": "Tune Kicker",
@@ -426,10 +413,11 @@
       "subsystem": "Social media",
       "priority": "High",
       "due": "2026-12-07",
-      "done": false,
-      "status": "todo",
+      "done": true,
+      "status": "done",
       "notes": "",
-      "parts": []
+      "parts": [],
+      "doneOn": "2026-12-14"
     },
     {
       "id": "0079077e-c50f-49bd-b339-1f198fd67a5e",
@@ -439,10 +427,11 @@
       "subsystem": "Social media",
       "priority": "High",
       "due": "2026-12-10",
-      "done": false,
-      "status": "todo",
+      "done": true,
+      "status": "done",
       "notes": "",
-      "parts": []
+      "parts": [],
+      "doneOn": "2026-12-14"
     },
     {
       "id": "d10428b2-7ddd-4397-b109-297a0454b8e1",
@@ -452,10 +441,11 @@
       "subsystem": "Social media",
       "priority": "High",
       "due": "2026-12-10",
-      "done": false,
-      "status": "todo",
+      "done": true,
+      "status": "done",
       "notes": "",
-      "parts": []
+      "parts": [],
+      "doneOn": "2026-12-14"
     },
     {
       "id": "35201c7d-d189-476f-9cdb-18746c1116f7",
@@ -465,10 +455,11 @@
       "subsystem": "Social media",
       "priority": "High",
       "due": "2026-12-04",
-      "done": false,
-      "status": "todo",
+      "done": true,
+      "status": "done",
       "notes": "",
-      "parts": []
+      "parts": [],
+      "doneOn": "2026-12-14"
     },
     {
       "id": "f2bc8e9c-e239-4f03-87b3-537e0b86da43",
@@ -825,13 +816,6 @@
       "location": "Holy Trinity"
     },
     {
-      "id": "1f98e17f-6add-4b62-8638-6f66e11a7769",
-      "name": "Mock Kickoff",
-      "start": "2026-12-14",
-      "end": "",
-      "location": "Holy Trinity"
-    },
-    {
       "id": "79ecef9a-3559-4f27-be67-68e15d1f2f1a",
       "name": "Leads Meeting @4:00",
       "start": "2026-11-30",
@@ -1002,5 +986,5 @@
       "deleted": "2026-11-09"
     }
   ],
-  "updated": "2026-12-07T21:01:47.715Z"
+  "updated": "2026-12-14T13:31:32.603Z"
 }
