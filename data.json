@@ -758,6 +758,24 @@
       "time": "2:45 to 3:30",
       "where": "Classroom",
       "notes": ""
+    },
+    {
+      "id": "3a932ad3-d13a-4081-a04b-022f778641b7",
+      "team": "programming",
+      "date": "2027-01-04",
+      "title": "Workshop 7",
+      "time": "2:45-4",
+      "where": "Classroom",
+      "notes": ""
+    },
+    {
+      "id": "53cde33c-8fe9-4a15-adc0-830280b94297",
+      "team": "programming",
+      "date": "2027-01-07",
+      "title": "FRC Software Workshop 1",
+      "time": "2:45-4",
+      "where": "Classroom",
+      "notes": ""
     }
   ],
   "events": [
@@ -986,5 +1004,5 @@
       "deleted": "2026-11-09"
     }
   ],
-  "updated": "2026-12-14T13:31:32.603Z"
+  "updated": "2026-12-14T20:58:57.503Z"
 }
